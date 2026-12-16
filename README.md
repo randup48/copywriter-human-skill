@@ -1,0 +1,32 @@
+# copywriter-human
+
+Skill pribadi Claude Code untuk menulis dan menyunting teks produk (halaman depan, teks UI, pesan error, README) supaya terbaca
+ditulis orang yang paham produknya: spesifik, jujur, sesuai pembaca, dan tanpa ciri tulisan AI asal jadi.
+
+Pasangan dari [ui-polish](https://github.com/randup48/ui-polish-skill): desain dan tulisan sama-sama dipilih dengan sengaja.
+
+Mode: `tulis` · `sunting` · `audit`
+
+## Pasang
+
+```bash
+git clone https://github.com/randup48/copywriter-human-skill ~/.claude/skills/copywriter-human
+```
+
+Lalu di Claude Code: `/copywriter-human tulis halaman depan`, `/copywriter-human audit src/`, dst.
+
+## Isi
+
+- `SKILL.md`: aturan inti, langkah kenali pembaca, tiga mode, dan alat
+- `reference/tanda-ai.md`: ciri tulisan AI (isi, kalimat, format, kosakata promosi Indonesia) beserta penggantinya, plus lima tes cepat
+- `reference/halaman-depan.md`: tingkat kesadaran pembaca, urutan halaman depan, judul, kalimat fitur, bukti, kesalahan umum
+- `reference/microcopy.md`: tombol, label, error, state kosong, toast, konfirmasi
+- `reference/sumber.md`: sumber yang dibaca dan apa yang diambil dari masing-masing
+- `scripts/cek-tulisan.mjs`: penanda frasa ciri AI, tanda pisah, tanda seru, emoji bullet, Title Case, dan kalimat terlalu panjang (Node ≥ 18, tanpa dependency)
+
+```bash
+node scripts/cek-tulisan.mjs src/ --max-words 25
+```
+
+Sumber utama: panduan *Signs of AI writing* Wikipedia, riset membaca di web Nielsen Norman Group, Copyhackers, Stripe Atlas,
+GOV.UK, dan Mailchimp Content Style Guide. Daftar lengkap di `reference/sumber.md`.
