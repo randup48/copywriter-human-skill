@@ -23,8 +23,11 @@ Obatnya bukan mengganti sinonim, tapi **punya sesuatu yang spesifik untuk dikata
 3. **Satu pesan per layar/bagian.** Tulis dalam satu kalimat sebelum menulis apa pun. Tidak bisa → belum siap menulis.
 4. **Kumpulkan bahan nyata dulu**: fitur yang benar-benar ada (baca kodenya), angka nyata, contoh kasus, kata yang dipakai pengguna sendiri
    (issue, chat, ulasan, cara user menjelaskan app-nya). Kalimat terbaik sering dicuri dari mulut pengguna.
-5. **Suara app**: ambil dari kartu arah desain ui-polish kalau ada (nada, sapaan kamu/Anda, emoji, istilah). Belum ada → simpulkan dari
-   teks yang sudah ada di app, catat 3 sifat dengan "tapi tidak" (contoh: *santai tapi tidak sok akrab*), tanya user kalau ragu.
+5. **Kartu suara app** ([suara.md](reference/suara.md)): pembaca, tiga sifat dengan "tapi tidak", sapaan, istilah tetap, emoji, kata
+   dilarang. Ambil dari kartu arah desain ui-polish atau dokumen di repo kalau ada. Belum ada → simpulkan dari teks yang sudah ada di app,
+   tanya user kalau ragu, dan tawarkan untuk disimpan di repo.
+6. **App pribadi tanpa pengguna untuk diwawancara?** Bahan "suara pengguna" diambil dari cara user sendiri menjelaskan app-nya di chat,
+   dokumen spesifikasi, issue, dan komentar kode. Kata-kata itu lebih jujur daripada kosakata pemasaran.
 
 ## Aturan tetap
 
@@ -33,6 +36,8 @@ Obatnya bukan mengganti sinonim, tapi **punya sesuatu yang spesifik untuk dikata
 2. **Tulis tentang pembaca, bukan tentang produk.** Kalimat dimulai dari apa yang dia lakukan/dapat ("Geser jumlah pengguna…"),
    bukan "Kami menghadirkan…".
 3. **Jujur.** Tidak ada klaim yang tidak bisa ditunjukkan di app. Batasan disebut terang (mis. "angka ilustratif"). Jujur = dipercaya.
+   Jangan pernah mengarang angka, testimoni, logo klien, jumlah pengguna, atau rating. Angka di halaman sebaiknya **dihitung dari sumber
+   yang sama dengan app** (engine, database, konfigurasi), bukan diketik tangan, supaya tidak basi saat app berubah.
 4. **Bahasa sehari-hari yang tepat.** Kata pendek yang biasa dipakai orang; istilah teknis boleh kalau pembacanya memakai istilah itu,
    dijelaskan sekali saat pertama muncul. Satu istilah untuk satu konsep di seluruh app.
 5. **Kalimat aktif, ≤ 25 kata, satu gagasan per kalimat.** Paragraf ≤ 3 kalimat di layar. Variasikan panjang: kalimat pendek untuk
@@ -47,6 +52,26 @@ Obatnya bukan mengganti sinonim, tapi **punya sesuatu yang spesifik untuk dikata
    jangan menambah bagian halaman hanya karena template landing page punya bagian itu. Pasangkan dengan skill **ui-polish**.
 10. **Sedikit lebih baik.** Halaman yang dipotong separuh kata-katanya hampir selalu lebih mudah dipakai. Setiap kalimat harus menjawab
     "kalau dihapus, apa yang hilang?".
+11. **Bahasa Indonesia yang rapi** ([bahasa-indonesia.md](reference/bahasa-indonesia.md)): ejaan EYD V, kata baku, kapital kalimat di UI,
+    tanpa terjemahan harfiah ("di mana" sebagai kata hubung, "yang mana", "Anda dapat melakukan…") dan tanpa kata mubazir.
+12. **Ramah pembaca layar.** Teks link menjelaskan tujuannya sendiri ("Lihat cara hitungnya", bukan "di sini"); `alt` gambar menyebut isi atau
+    fungsinya; `aria-label` memakai kata yang sama dengan label yang terlihat; jangan merujuk warna atau posisi saja ("tombol hijau di kanan").
+
+### Panjang mengikuti tempatnya
+
+| Tempat | Patokan |
+|---|---|
+| Judul halaman depan | 8–14 kata, muat 2–3 baris di desktop |
+| Kalimat penjelas di bawah judul | 1–2 kalimat, ≤ 45 kata total |
+| Judul bagian | ≤ 8 kata |
+| Tombol | 1–4 kata, satu baris, diawali kata kerja |
+| Label field / menu | 1–3 kata |
+| Toast | satu kalimat + aksi (Urungkan) |
+| Pesan error | apa yang terjadi + cara memperbaiki, ≤ 2 kalimat |
+| Meta description | 120–160 karakter, kalimat lengkap |
+| Judul tab (`<title>`) | nama halaman lalu nama app, ≤ 60 karakter |
+
+Kalau teks harus lebih panjang dari patokan, ubah tata letaknya (atau isinya), jangan mengecilkan huruf.
 
 ## Mode
 
@@ -56,6 +81,8 @@ Obatnya bukan mengganti sinonim, tapi **punya sesuatu yang spesifik untuk dikata
    bukan template. Halaman depan → [halaman-depan.md](reference/halaman-depan.md). Teks UI kecil → [microcopy.md](reference/microcopy.md).
 3. Draf pertama boleh panjang. Lalu jalankan **mode sunting** atas draf itu.
 4. Sajikan teks final + 1 kalimat alasan untuk keputusan yang tidak jelas (mis. kenapa judul memakai angka).
+   Untuk judul, tagline, dan nama: beri **2–3 pilihan yang benar-benar berbeda arahnya** (mis. aksi, angka, masalah) + rekomendasi,
+   bukan tiga variasi kata dari kalimat yang sama. Contoh lengkap di [contoh.md](reference/contoh.md).
 
 ### sunting: perbaiki teks yang ada (tujuh sapuan)
 Baca ulang beberapa kali, tiap kali dengan satu pertanyaan. Diadaptasi dari *Seven Sweeps* (Copyhackers):
@@ -66,7 +93,8 @@ Baca ulang beberapa kali, tiap kali dengan satu pertanyaan. Diadaptasi dari *Sev
 5. **Spesifik**: ada kata yang bisa ditempel ke produk lain? Ganti dengan detail milik produk ini.
 6. **Emosi**: terasa ada manusia yang peduli, tanpa jadi lebay?
 7. **Nol risiko**: pembaca tahu persis apa yang terjadi kalau dia klik (gratis? perlu akun? bisa dibatalkan?).
-Terakhir: jalankan `node scripts/cek-tulisan.mjs <file|folder>` dan bereskan temuannya (lihat *Alat*). Laporkan sebelum → sesudah
+Terakhir: cek ejaan & terjemahan harfiah ([bahasa-indonesia.md](reference/bahasa-indonesia.md)), jalankan
+`node scripts/cek-tulisan.mjs <file|folder>`, dan bereskan temuannya (lihat *Alat*). Laporkan dalam tabel sebelum → sesudah → alasan
 untuk perubahan penting.
 
 ### audit: cek teks app (tidak mengubah)
@@ -84,10 +112,27 @@ untuk perubahan penting.
   baris daftar, Judul Bergaya Huruf Besar di heading Markdown, dan kalimat lebih dari `--max-words` kata (hanya di teks prosa: .md, .txt, .html).
 - Hasilnya **kandidat**, bukan vonis: sebuah kata bisa saja tepat di konteksnya. Putuskan dengan membaca kalimatnya.
   Dokumen yang mengutip contoh kalimat buruk (seperti file di skill ini) memang akan ikut ditandai.
+- Juga menandai ejaan yang sering salah (dimana, silahkan, merubah, apapun) dan pleonasme (adalah merupakan, agar supaya, demi untuk).
+- Baris yang sengaja dibiarkan: tambahkan komentar `cek-tulisan: abaikan` di baris itu.
 - Default melewati `node_modules`, `dist`, `.git`, `.angular`, file `*.test.*`/`*.spec.*`.
+- `node scripts/selftest.mjs`: memastikan tiap aturan menangkap contoh salah di `scripts/fixtures/salah.md` dan bersih di `fixtures/ok.md`.
+  **Wajib lulus setelah mengubah script.** Temuan baru (salah tangkap atau yang lolos) → tambahkan ke fixture dulu, baru ubah aturannya.
+
+## Referensi
+
+| File | Isi | Baca saat |
+|---|---|---|
+| [tanda-ai.md](reference/tanda-ai.md) | ciri tulisan AI (isi, kalimat, format, kosakata promosi) + pengganti + lima tes cepat | menulis atau menyunting apa pun |
+| [halaman-depan.md](reference/halaman-depan.md) | tingkat kesadaran pembaca, urutan halaman depan, judul, kalimat fitur, bukti | beranda, landing, README bagian atas |
+| [microcopy.md](reference/microcopy.md) | tombol, label, petunjuk, error, state kosong, toast, konfirmasi | teks di dalam app |
+| [suara.md](reference/suara.md) | format kartu suara, sifat "tapi tidak", nada per momen, contoh | Langkah 0, app baru, teks terasa tidak konsisten |
+| [bahasa-indonesia.md](reference/bahasa-indonesia.md) | sapaan, istilah Inggris vs Indonesia, ejaan EYD V, terjemahan harfiah, angka | semua teks berbahasa Indonesia |
+| [contoh.md](reference/contoh.md) | sebelum → sesudah dari proyek nyata, dengan alasan | butuh contoh pola |
+| [sumber.md](reference/sumber.md) | sumber yang dibaca dan apa yang diambil | menambah atau memeriksa aturan |
 
 ## Selesai berarti
 - Teks dibaca keras-keras dan terdengar seperti orang bicara.
+- Sesuai kartu suara: sapaan, istilah, dan kapitalisasi sama di semua layar.
 - Tidak ada klaim yang tidak bisa ditunjukkan di app.
 - `cek-tulisan.mjs` bersih atau sisa temuannya disengaja (sebut alasannya).
 - Layarnya difoto dan dicek bareng ui-polish: teks tidak terpotong, panjang judul cocok dengan tata letak, hierarki jelas.

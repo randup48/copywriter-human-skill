@@ -61,7 +61,19 @@ const RULES = [
   [/^\s*(selain itu|lebih lanjut|oleh karena itu),/m, 'Susun ulang supaya tidak perlu kata sambung'],
   // Analisis dangkal di ujung kalimat
   [/,\s*(menegaskan|mencerminkan|menunjukkan komitmen|menandai|highlighting|underscoring|showcasing|reflecting)\b/, 'Hapus anak kalimat penilaian; tulis faktanya'],
+  // Ejaan yang sering salah (EYD V / KBBI)
+  [/\b(dimana|disini|disana|kemana|kesini|kesana)\b/, 'Kata depan di/ke dipisah: di mana, di sini, ke mana'],
+  [/\b(apapun|siapapun|kapanpun|manapun|dimanapun)\b/, 'Partikel pun dipisah: apa pun, siapa pun'],
+  [/\bsilahkan\b/, 'Baku: silakan'],
+  [/\bmerubah\b/, 'Baku: mengubah'],
+  [/\b(antri|resiko|ijin|praktek|aktifitas|efektifitas|kwalitas|sekedar|nasehat|jadual)\b/, 'Pakai kata baku KBBI (antre, risiko, izin, praktik, aktivitas, sekadar, …)'],
+  // Pleonasme & terjemahan harfiah
+  [/\b(adalah merupakan|agar supaya|demi untuk|dan lain sebagainya|seperti misalnya|sejak dari)\b/, 'Kata mubazir: pilih satu'],
+  [/\bsangat \p{L}+ sekali\b/u, 'Pilih "sangat" atau "sekali", bukan dua-duanya'],
+  [/\byang mana\b|,\s*di mana\b/, 'Kata hubung terjemahan (which/where): pecah kalimat atau pakai "dan", "tempat", "yang"'],
+  [/\b(anda|kamu) dapat melakukan\b/, 'Nominalisasi: langsung pakai kata kerjanya'],
 ];
+const IGNORE = /cek-tulisan:\s*abaikan/;
 
 const EMOJI_BULLET = /^\s*([-*]\s*)?[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]️?\s/u;
 const files = [];
@@ -87,10 +99,16 @@ for (const file of files) {
   const src = readFileSync(file, 'utf8');
   const lines = src.split(/\r?\n/);
   lines.forEach((ln, i) => {
+    if (IGNORE.test(ln)) return;
     const low = ln.toLowerCase();
     for (const [re, tip] of RULES) {
-      const m = low.match(re);
-      if (m) add(file, i + 1, 'frasa', `"${m[0]}" · ${ln}`, tip);
+      // Semua kemunculan di satu baris, tiap frasa berbeda dilaporkan sekali.
+      const seen = new Set();
+      for (const m of low.matchAll(new RegExp(re.source, re.flags.replace('g', '') + 'g'))) {
+        if (seen.has(m[0])) continue;
+        seen.add(m[0]);
+        add(file, i + 1, 'frasa', `"${m[0]}" · ${ln}`, tip);
+      }
     }
     const dashes = (ln.match(/—/g) || []).length;
     if (dashes) add(file, i + 1, 'tanda pisah', ln, 'Pakai titik, koma, atau titik dua');

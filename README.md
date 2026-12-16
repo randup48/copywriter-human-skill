@@ -21,8 +21,12 @@ Lalu di Claude Code: `/copywriter-human tulis halaman depan`, `/copywriter-human
 - `reference/tanda-ai.md`: ciri tulisan AI (isi, kalimat, format, kosakata promosi Indonesia) beserta penggantinya, plus lima tes cepat
 - `reference/halaman-depan.md`: tingkat kesadaran pembaca, urutan halaman depan, judul, kalimat fitur, bukti, kesalahan umum
 - `reference/microcopy.md`: tombol, label, error, state kosong, toast, konfirmasi
+- `reference/suara.md`: kartu suara app (sifat "tapi tidak", sapaan, istilah, kata dilarang) dan nada per momen
+- `reference/bahasa-indonesia.md`: sapaan kamu/Anda, istilah Inggris vs Indonesia, ejaan EYD V yang sering salah, terjemahan harfiah, angka
+- `reference/contoh.md`: sebelum → sesudah dari proyek nyata, dengan alasan
 - `reference/sumber.md`: sumber yang dibaca dan apa yang diambil dari masing-masing
-- `scripts/cek-tulisan.mjs`: penanda frasa ciri AI, tanda pisah, tanda seru, emoji bullet, Title Case, dan kalimat terlalu panjang (Node ≥ 18, tanpa dependency)
+- `scripts/cek-tulisan.mjs`: penanda frasa ciri AI, ejaan yang sering salah, kata mubazir, tanda pisah, tanda seru, emoji bullet, Title Case, dan kalimat terlalu panjang (Node ≥ 18, tanpa dependency). Abaikan satu baris dengan komentar `cek-tulisan: abaikan`.
+- `scripts/selftest.mjs` + `scripts/fixtures/`: uji mandiri, tiap pola harus tertangkap di contoh salah dan bersih di contoh benar
 
 ```bash
 node scripts/cek-tulisan.mjs src/ --max-words 25
