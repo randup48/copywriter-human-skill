@@ -3,7 +3,7 @@
 Skill pribadi Claude Code untuk menulis dan menyunting teks produk (halaman depan, teks UI, pesan error, README) supaya terbaca
 ditulis orang yang paham produknya: spesifik, jujur, sesuai pembaca, dan tanpa ciri tulisan AI asal jadi.
 
-Pasangan dari [ui-polish](https://github.com/randup48/ui-polish-skill): desain dan tulisan sama-sama dipilih dengan sengaja.
+Dipakai bersama [product-design](https://github.com/randup48/product-design-skill) (fondasi & alasan desain) dan [ui-polish](https://github.com/randup48/ui-polish-skill) (tampilan): desain dan tulisan sama-sama dipilih dengan sengaja.
 
 Mode: `tulis` · `sunting` · `audit`
 

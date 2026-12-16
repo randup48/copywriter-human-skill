@@ -24,7 +24,8 @@ Obatnya bukan mengganti sinonim, tapi **punya sesuatu yang spesifik untuk dikata
 4. **Kumpulkan bahan nyata dulu**: fitur yang benar-benar ada (baca kodenya), angka nyata, contoh kasus, kata yang dipakai pengguna sendiri
    (issue, chat, ulasan, cara user menjelaskan app-nya). Kalimat terbaik sering dicuri dari mulut pengguna.
 5. **Kartu suara app** ([suara.md](reference/suara.md)): pembaca, tiga sifat dengan "tapi tidak", sapaan, istilah tetap, emoji, kata
-   dilarang. Ambil dari kartu arah desain ui-polish atau dokumen di repo kalau ada. Belum ada → simpulkan dari teks yang sudah ada di app,
+   dilarang. Ambil dari `docs/design.md` (dibuat skill product-design) atau kartu arah desain ui-polish kalau ada; job story dan tugas utama
+   di sana adalah bahan terbaik untuk "pembaca dan momennya". Belum ada → simpulkan dari teks yang sudah ada di app,
    tanya user kalau ragu, dan tawarkan untuk disimpan di repo.
 6. **App pribadi tanpa pengguna untuk diwawancara?** Bahan "suara pengguna" diambil dari cara user sendiri menjelaskan app-nya di chat,
    dokumen spesifikasi, issue, dan komentar kode. Kata-kata itu lebih jujur daripada kosakata pemasaran.
