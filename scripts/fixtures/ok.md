@@ -1,6 +1,6 @@
 # Ketik jumlah pengguna, lihat server mana yang kewalahan duluan
 
-ScaleSim mengubah angka bisnis jadi susunan server. Bebannya dianimasikan dari 1 sampai 10 juta pengguna.
+Simulator ini mengubah angka bisnis jadi susunan server. Bebannya dianimasikan dari 1 sampai 10 juta pengguna.
 
 Susunan ini kuat sampai sekitar 2,2 juta pengguna. Yang pertama kewalahan adalah database utama.
 

@@ -45,10 +45,10 @@ Sifat saja terlalu kabur ("ramah" bisa berarti apa saja). Pasangan "tapi tidak" 
 
 Humor hanya di momen netral atau senang, tidak pernah di error, uang, atau data hilang.
 
-## Contoh: ScaleSim
+## Contoh: simulator arsitektur (fiktif)
 
 ```
-Suara ScaleSim
+Suara <simulator arsitektur>
 Pembaca utama : developer yang mulai memikirkan skala, tech lead, mahasiswa; belajar sendiri, tidak terburu-buru
 Tiga sifat    : lugas tapi tidak dingin
                 teknis tapi tidak penuh singkatan (istilah dijelaskan sekali)

@@ -53,7 +53,7 @@ Ciri tulisan yang "terasa diterjemahkan" (dari Inggris, atau dari model AI yang 
 | "adalah merupakan", "agar supaya", "demi untuk", "sangat … sekali", "para … -para" | pleonasme | pilih satu: "adalah", "agar", "untuk", "sangat" |
 | "Dan lain sebagainya" di akhir daftar | menggantung, malas menyebut | sebut isinya, atau "dan lainnya" sekali saja |
 | "Klik tombol di bawah ini untuk…" | menunjuk tata letak | tulis tombolnya dengan jelas, cukup |
-| "Selamat datang di ScaleSim!" sebagai judul | basa-basi, tidak memberi informasi | judul yang mengatakan apa yang bisa dilakukan |
+| "Selamat datang di <nama app>!" sebagai judul | basa-basi, tidak memberi informasi | judul yang mengatakan apa yang bisa dilakukan |
 
 ## Angka dan satuan dalam kalimat
 

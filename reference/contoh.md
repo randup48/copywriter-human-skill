@@ -1,8 +1,8 @@
 # Contoh sebelum dan sesudah
 
-Contoh nyata dari proyek user. Tiap perbaikan diberi alasan satu kalimat, supaya polanya bisa dipakai ulang.
+Contoh dari proyek nyata, nama app disamarkan. Tiap perbaikan diberi alasan satu kalimat, supaya polanya bisa dipakai ulang.
 
-## Judul halaman depan (ScaleSim)
+## Judul halaman depan (simulator arsitektur, fiktif)
 
 | Versi | Teks | Kenapa |
 |---|---|---|
