@@ -34,3 +34,5 @@ node scripts/cek-tulisan.mjs src/ --max-words 25
 
 Sumber utama: panduan *Signs of AI writing* Wikipedia, riset membaca di web Nielsen Norman Group, Copyhackers, Stripe Atlas,
 GOV.UK, dan Mailchimp Content Style Guide. Daftar lengkap di `reference/sumber.md`.
+
+Sumber tiap aturan dan kekuatan buktinya ada di [reference/dasar.md](reference/dasar.md).
